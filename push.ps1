@@ -29,30 +29,39 @@ try {
     if ($LASTEXITCODE -ne 0) {
         throw 'Could not read the Git working tree status.'
     }
-    if (-not $changes) {
-        Write-Host 'There are no changes to commit.'
-        exit 0
+    if ($changes) {
+        Write-Host 'The following changes will be committed:'
+        $changes | ForEach-Object { Write-Host $_ }
+
+        if ([string]::IsNullOrWhiteSpace($Message)) {
+            $Message = Read-Host 'Enter a commit message'
+        }
+        if ([string]::IsNullOrWhiteSpace($Message)) {
+            throw 'The commit message cannot be empty.'
+        }
+        $confirmation = Read-Host 'Commit all listed changes and push to origin? [y/N]'
+    }
+    else {
+        Write-Host 'There are no uncommitted changes.'
+        $confirmation = Read-Host 'Push existing commits to origin? [y/N]'
     }
 
-    Write-Host 'The following changes will be committed:'
-    $changes | ForEach-Object { Write-Host $_ }
-
-    if ([string]::IsNullOrWhiteSpace($Message)) {
-        $Message = Read-Host 'Enter a commit message'
-    }
-    if ([string]::IsNullOrWhiteSpace($Message)) {
-        throw 'The commit message cannot be empty.'
-    }
-
-    $confirmation = Read-Host 'Commit all listed changes and push to origin? [y/N]'
     if ($confirmation -notmatch '^(y|yes)$') {
         Write-Host 'Cancelled.'
         exit 0
     }
 
-    Invoke-Git -Arguments @('add', '--all')
-    Invoke-Git -Arguments @('commit', '-m', $Message)
-    Invoke-Git -Arguments @('push', '--set-upstream', 'origin', $branch)
+    if ($changes) {
+        Invoke-Git -Arguments @('add', '--all')
+        Invoke-Git -Arguments @('commit', '-m', $Message)
+    }
+
+    try {
+        Invoke-Git -Arguments @('push', '--set-upstream', 'origin', $branch)
+    }
+    catch {
+        throw "Push failed. Check the origin URL, GitHub authentication, and write permissions. Details: $_"
+    }
 
     Write-Host "Commit pushed to origin/$branch."
 }
