@@ -1,0 +1,24 @@
+views:
+  - type: table
+    name: 表格
+    filters:
+      and:
+        - file.ext != "png"
+        - file.ext != "jpg"
+    order:
+      - file.name
+      - file.ctime
+      - file.mtime
+      - file.ext
+      - file.folder
+      - file.size
+      - file.tags
+    sort:
+      - property: file.folder
+        direction: DESC
+    columnSize:
+      file.ctime: 162
+      file.mtime: 155
+      file.ext: 75
+  - type: cards
+    name: 视图

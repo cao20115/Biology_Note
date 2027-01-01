@@ -1,0 +1,7 @@
+{
+  "newLinkFormat": "relative",
+  "attachmentFolderPath": "./source",
+  "alwaysUpdateLinks": true,
+  "livePreview": false,
+  "useMarkdownLinks": true
+}

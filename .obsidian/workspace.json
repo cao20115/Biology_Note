@@ -1,0 +1,242 @@
+{
+  "main": {
+    "id": "843559a692a21d18",
+    "type": "split",
+    "children": [
+      {
+        "id": "e88aa4a6d1b1a4d9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "53e18eee56fecce1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Biology/植物学/0x04. 植物分类/0x01. 藻类植物.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "0x01. 藻类植物"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "895e522259c7de90",
+    "type": "split",
+    "children": [
+      {
+        "id": "500b0bf4415976e0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b5c3a8caec47c550",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "382b7c44722f1bb1",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "c64ef80a119f240b",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "19e6859f4c0d83bd",
+    "type": "split",
+    "children": [
+      {
+        "id": "5247e9f156d8ef4f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "03ebc05ea68a57c2",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Start/Start.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Start 的反向链接列表"
+            }
+          },
+          {
+            "id": "ceb91ee32e2e3623",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "6e2c2e6ad48ea294",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "a3e2f4459af1d69e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "数学/Problem1.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Problem1 的大纲"
+            }
+          },
+          {
+            "id": "41cfc48854c96d7c",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:新建数据库": false,
+      "workspaces:管理工作区布局": false,
+      "switcher:打开快速切换": false,
+      "templates:插入模板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "command-palette:打开命令面板": false,
+      "graph:查看关系图谱": false,
+      "obsidian-kanban:创建新看板": false,
+      "canvas:新建白板": false,
+      "random-note:开始漫游笔记": false,
+      "audio-recorder:开始/结束录音": false,
+      "obsidian-excalidraw-plugin:新建绘图文件": false
+    }
+  },
+  "active": "53e18eee56fecce1",
+  "lastOpenFiles": [
+    "PLAN.md",
+    "Biology/0x00. Index.md",
+    "Biology/动物学/0x02. 动物分类/0x0B. 脊索动物门.md",
+    "Biology/动物学/0x02. 动物分类/0x0A. 半索动物门.md",
+    "Biology/动物学/0x02. 动物分类/0x0B. 脊索动物/0x05. 哺乳纲.md",
+    "Biology/动物学/0x02. 动物分类/0x0B. 脊索动物/0x04. 鸟纲.md",
+    "Biology/动物学/0x02. 动物分类/0x0B. 脊索动物/0x03. 爬行纲.md",
+    "Biology/动物学/0x02. 动物分类/0x0B. 脊索动物/0x02. 两栖纲.md",
+    "Biology/动物学/0x02. 动物分类/0x0B. 脊索动物/0x01. 圆口纲与鱼纲.md",
+    "Biology/动物学/0x02. 动物分类/0x01. 原生动物门.md",
+    "Biology/动物学/0x02. 动物分类/0x02. 多孔动物门.md",
+    "Biology/动物学/0x02. 动物分类/0x03. 腔肠动物门.md",
+    "Biology/动物学/0x02. 动物分类/0x04. 扁形动物门.md",
+    "Biology/动物学/0x02. 动物分类/0x05. 原腔动物类.md",
+    "Biology/动物学/0x02. 动物分类/0x06. 环节动物门.md",
+    "Biology/动物学/0x02. 动物分类/0x07. 软体动物门.md",
+    "Biology/动物学/0x02. 动物分类/0x08. 节肢动物门.md",
+    "Biology/动物学/0x02. 动物分类/0x09. 棘皮动物门.md",
+    "总数据库.base",
+    "未命名 1.base",
+    "未命名.base",
+    "Biology/植物学/0x04. 植物分类/0x03. 苔藓植物门.md",
+    "Biology/植物学/0x04. 植物分类/0x02. 菌类植物.md",
+    "Biology/植物学/0x04. 植物分类/0x01. 藻类植物.md",
+    "Biology/植物学/0x04. 植物分类.md",
+    "Tips/Ad-notes.md",
+    "Tips/Don't touch it..md",
+    "周复盘/2025年-第33周-周复盘.md",
+    "周复盘/2025年-第34周-周复盘.md",
+    "Biology/动物学/0x02. 动物分类/source/Pasted image 20250902195608.png",
+    "Biology/动物学/0x02. 动物分类/source/Pasted image 20250902195542.png",
+    "Biology/动物学/0x02. 动物分类/source/Pasted image 20250902195531.png",
+    "Biology/动物学/0x02. 动物分类/source/Pasted image 20250902195526.png",
+    "Biology/动物学/0x02. 动物分类/source/Pasted image 20250902194833.png",
+    "Biology/动物学/0x02. 动物分类/source/Pasted image 20250902194826.png",
+    "Biology/动物学/0x02. 动物分类/source/Pasted image 20250902194821.png",
+    "Biology/动物学/0x02. 动物分类/source/Pasted image 20250902194753.png",
+    "Biology/动物学/0x02. 动物分类/source/Pasted image 20250902194730.png",
+    "Biology/动物学/0x02. 动物分类/source/Pasted image 20250902194719.png",
+    "Biology/动物学/0x02. 动物分类/source",
+    "Biology/动物学/0x02. 动物分类/0x0B. 脊索动物",
+    "Biology/动物学/0x02. 动物分类",
+    "Biology/动物学/source",
+    "Biology/植物学/0x04. 植物分类/source",
+    "Biology/植物学/0x04. 植物分类",
+    "Excalidraw",
+    "未命名.canvas"
+  ]
+}
