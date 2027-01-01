@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Biology/植物学/0x04. 植物分类/0x01. 藻类植物.md",
+                "file": "Biology/动物学/0x02. 动物分类/0x0B. 脊索动物门.md",
                 "mode": "source",
                 "source": true,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "0x01. 藻类植物"
+              "title": "0x0B. 脊索动物门"
             }
           }
         ]
@@ -191,18 +191,24 @@
   },
   "active": "53e18eee56fecce1",
   "lastOpenFiles": [
+    "Biology/动物学/0x02. 动物分类/0x0A. 半索动物门.md",
+    "Biology/动物学/0x02. 动物分类/0x0B. 脊索动物/0x04. 鸟纲.md",
+    "Biology/植物学/0x01. 植物的细胞与组织.md",
+    "Biology/植物学/0x02. 种子植物的营养器官.md",
+    "Biology/植物学/0x00. 植物学 Index.md",
+    "Biology/动物学/0x01. 动物组织与细胞.md",
+    "Biology/动物学/0x02. 动物分类/0x03. 腔肠动物门.md",
+    "Biology/动物学/0x02. 动物分类/0x02. 多孔动物门.md",
+    "Biology/动物学/0x02. 动物分类/0x0B. 脊索动物/0x03. 爬行纲.md",
+    "Biology/动物学/0x02. 动物分类/0x0B. 脊索动物/0x05. 哺乳纲.md",
+    "Biology/动物学/0x02. 动物分类/0x0B. 脊索动物/0x02. 两栖纲.md",
+    "Biology/动物学/0x02. 动物分类/0x0B. 脊索动物/0x01. 圆口纲与鱼纲.md",
+    "Biology/植物学/0x04. 植物分类/0x06. 被子植物门.md",
+    "Biology/植物学/0x04. 植物分类/0x01. 藻类植物.md",
     "PLAN.md",
     "Biology/0x00. Index.md",
     "Biology/动物学/0x02. 动物分类/0x0B. 脊索动物门.md",
-    "Biology/动物学/0x02. 动物分类/0x0A. 半索动物门.md",
-    "Biology/动物学/0x02. 动物分类/0x0B. 脊索动物/0x05. 哺乳纲.md",
-    "Biology/动物学/0x02. 动物分类/0x0B. 脊索动物/0x04. 鸟纲.md",
-    "Biology/动物学/0x02. 动物分类/0x0B. 脊索动物/0x03. 爬行纲.md",
-    "Biology/动物学/0x02. 动物分类/0x0B. 脊索动物/0x02. 两栖纲.md",
-    "Biology/动物学/0x02. 动物分类/0x0B. 脊索动物/0x01. 圆口纲与鱼纲.md",
     "Biology/动物学/0x02. 动物分类/0x01. 原生动物门.md",
-    "Biology/动物学/0x02. 动物分类/0x02. 多孔动物门.md",
-    "Biology/动物学/0x02. 动物分类/0x03. 腔肠动物门.md",
     "Biology/动物学/0x02. 动物分类/0x04. 扁形动物门.md",
     "Biology/动物学/0x02. 动物分类/0x05. 原腔动物类.md",
     "Biology/动物学/0x02. 动物分类/0x06. 环节动物门.md",
@@ -214,12 +220,6 @@
     "未命名.base",
     "Biology/植物学/0x04. 植物分类/0x03. 苔藓植物门.md",
     "Biology/植物学/0x04. 植物分类/0x02. 菌类植物.md",
-    "Biology/植物学/0x04. 植物分类/0x01. 藻类植物.md",
-    "Biology/植物学/0x04. 植物分类.md",
-    "Tips/Ad-notes.md",
-    "Tips/Don't touch it..md",
-    "周复盘/2025年-第33周-周复盘.md",
-    "周复盘/2025年-第34周-周复盘.md",
     "Biology/动物学/0x02. 动物分类/source/Pasted image 20250902195608.png",
     "Biology/动物学/0x02. 动物分类/source/Pasted image 20250902195542.png",
     "Biology/动物学/0x02. 动物分类/source/Pasted image 20250902195531.png",

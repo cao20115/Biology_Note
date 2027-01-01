@@ -1,6 +1,62 @@
 {
   "recentFiles": [
     {
+      "basename": "0x0B. 脊索动物门",
+      "path": "Biology/动物学/0x02. 动物分类/0x0B. 脊索动物门.md"
+    },
+    {
+      "basename": "0x0A. 半索动物门",
+      "path": "Biology/动物学/0x02. 动物分类/0x0A. 半索动物门.md"
+    },
+    {
+      "basename": "0x04. 鸟纲",
+      "path": "Biology/动物学/0x02. 动物分类/0x0B. 脊索动物/0x04. 鸟纲.md"
+    },
+    {
+      "basename": "0x01. 植物的细胞与组织",
+      "path": "Biology/植物学/0x01. 植物的细胞与组织.md"
+    },
+    {
+      "basename": "0x02. 种子植物的营养器官",
+      "path": "Biology/植物学/0x02. 种子植物的营养器官.md"
+    },
+    {
+      "basename": "0x00. 植物学 Index",
+      "path": "Biology/植物学/0x00. 植物学 Index.md"
+    },
+    {
+      "basename": "0x01. 动物组织与细胞",
+      "path": "Biology/动物学/0x01. 动物组织与细胞.md"
+    },
+    {
+      "basename": "0x03. 腔肠动物门",
+      "path": "Biology/动物学/0x02. 动物分类/0x03. 腔肠动物门.md"
+    },
+    {
+      "basename": "0x02. 多孔动物门",
+      "path": "Biology/动物学/0x02. 动物分类/0x02. 多孔动物门.md"
+    },
+    {
+      "basename": "0x03. 爬行纲",
+      "path": "Biology/动物学/0x02. 动物分类/0x0B. 脊索动物/0x03. 爬行纲.md"
+    },
+    {
+      "basename": "0x05. 哺乳纲",
+      "path": "Biology/动物学/0x02. 动物分类/0x0B. 脊索动物/0x05. 哺乳纲.md"
+    },
+    {
+      "basename": "0x02. 两栖纲",
+      "path": "Biology/动物学/0x02. 动物分类/0x0B. 脊索动物/0x02. 两栖纲.md"
+    },
+    {
+      "basename": "0x01. 圆口纲与鱼纲",
+      "path": "Biology/动物学/0x02. 动物分类/0x0B. 脊索动物/0x01. 圆口纲与鱼纲.md"
+    },
+    {
+      "basename": "0x06. 被子植物门",
+      "path": "Biology/植物学/0x04. 植物分类/0x06. 被子植物门.md"
+    },
+    {
       "basename": "0x01. 藻类植物",
       "path": "Biology/植物学/0x04. 植物分类/0x01. 藻类植物.md"
     },
@@ -13,44 +69,8 @@
       "path": "Biology/0x00. Index.md"
     },
     {
-      "basename": "0x0B. 脊索动物门",
-      "path": "Biology/动物学/0x02. 动物分类/0x0B. 脊索动物门.md"
-    },
-    {
-      "basename": "0x0A. 半索动物门",
-      "path": "Biology/动物学/0x02. 动物分类/0x0A. 半索动物门.md"
-    },
-    {
-      "basename": "0x05. 哺乳纲",
-      "path": "Biology/动物学/0x02. 动物分类/0x0B. 脊索动物/0x05. 哺乳纲.md"
-    },
-    {
-      "basename": "0x04. 鸟纲",
-      "path": "Biology/动物学/0x02. 动物分类/0x0B. 脊索动物/0x04. 鸟纲.md"
-    },
-    {
-      "basename": "0x03. 爬行纲",
-      "path": "Biology/动物学/0x02. 动物分类/0x0B. 脊索动物/0x03. 爬行纲.md"
-    },
-    {
-      "basename": "0x02. 两栖纲",
-      "path": "Biology/动物学/0x02. 动物分类/0x0B. 脊索动物/0x02. 两栖纲.md"
-    },
-    {
-      "basename": "0x01. 圆口纲与鱼纲",
-      "path": "Biology/动物学/0x02. 动物分类/0x0B. 脊索动物/0x01. 圆口纲与鱼纲.md"
-    },
-    {
       "basename": "0x01. 原生动物门",
       "path": "Biology/动物学/0x02. 动物分类/0x01. 原生动物门.md"
-    },
-    {
-      "basename": "0x02. 多孔动物门",
-      "path": "Biology/动物学/0x02. 动物分类/0x02. 多孔动物门.md"
-    },
-    {
-      "basename": "0x03. 腔肠动物门",
-      "path": "Biology/动物学/0x02. 动物分类/0x03. 腔肠动物门.md"
     },
     {
       "basename": "0x04. 扁形动物门",
@@ -149,14 +169,6 @@
       "path": "日记/2025-08-31.md"
     },
     {
-      "basename": "0x01. 动物组织与细胞",
-      "path": "Biology/动物学/0x01. 动物组织与细胞.md"
-    },
-    {
-      "basename": "0x06. 被子植物门",
-      "path": "Biology/植物学/0x04. 植物分类/0x06. 被子植物门.md"
-    },
-    {
       "basename": "0x05. 裸子植物门",
       "path": "Biology/植物学/0x04. 植物分类/0x05. 裸子植物门.md"
     },
@@ -187,18 +199,6 @@
     {
       "basename": "2025-08-15",
       "path": "日记/2025-08-15.md"
-    },
-    {
-      "basename": "2025-08-14",
-      "path": "日记/2025-08-14.md"
-    },
-    {
-      "basename": "2025-08-20",
-      "path": "日记/2025-08-20.md"
-    },
-    {
-      "basename": "2025-08-19",
-      "path": "日记/2025-08-19.md"
     }
   ],
   "omittedPaths": [],
