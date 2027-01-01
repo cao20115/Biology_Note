@@ -39,16 +39,19 @@ try {
         if ([string]::IsNullOrWhiteSpace($Message)) {
             throw 'The commit message cannot be empty.'
         }
-        $confirmation = Read-Host 'Commit all listed changes and push to origin? [y/N]'
+        $confirmation = Read-Host 'Commit all listed changes and push to origin? [Y/n]'
     }
     else {
         Write-Host 'There are no uncommitted changes.'
-        $confirmation = Read-Host 'Push existing commits to origin? [y/N]'
+        $confirmation = Read-Host 'Push existing commits to origin? [Y/n]'
     }
 
-    if ($confirmation -notmatch '^(y|yes)$') {
+    if ($confirmation -match '^(n|no)$') {
         Write-Host 'Cancelled.'
         exit 0
+    }
+    if ($confirmation -notmatch '^(|y|yes)$') {
+        throw 'Enter y, yes, n, or no.'
     }
 
     if ($changes) {
